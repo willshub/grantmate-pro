@@ -4,7 +4,7 @@
 
 [Live demo](https://grantmate-pro.vercel.app/) · Built with React, TypeScript, Vite, Tailwind CSS, and Supabase
 
-A web-based SaaS tool that helps freelance grant consultants and boutique firms speed up the grant writing process with AI-assisted workflows. This is a personal product build that I'm developing in the open.
+A web-based SaaS tool that helps freelance grant consultants and boutique firms speed up the grant writing process with AI-assisted workflows. This is a personal product build that I'm developing in the open. 
 
 ![GrantMate Pro screenshot](public/grantmate-pro-screenshot.png)
 
